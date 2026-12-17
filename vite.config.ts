@@ -13,17 +13,23 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.png', 'favicon-48.png', 'apple-touch-icon.png', 'pwa-192.png', 'pwa-512.png', 'kh-card-icon.jpg'],
+      includeAssets: ['favicon.png', 'favicon-48.png', 'apple-touch-icon.png', 'pwa-192.png', 'pwa-512.png', 'kh-card-icon.jpg', 'card-icon.svg'],
       manifest: {
-        name: '경호 카드',
-        short_name: '경호 카드',
-        description: '경호 카드 관리 앱',
-        theme_color: '#e89bb8',
-        background_color: '#fff5f8',
+        name: '💳 경호 카드',
+        short_name: '💳 경호 카드',
+        description: '카드 사용내역을 월별로 정리하는 앱',
+        theme_color: '#678aac',
+        background_color: '#e8f0f6',
         display: 'standalone',
         orientation: 'portrait',
         start_url: '/',
         icons: [
+          {
+            src: '/card-icon.svg',
+            sizes: 'any',
+            type: 'image/svg+xml',
+            purpose: 'any',
+          },
           {
             src: '/pwa-192.png',
             sizes: '192x192',

@@ -1,9 +1,9 @@
-﻿:root {
-  font-family: 'GFVewPenGray_K', system-ui, sans-serif;
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
   line-height: 1.5;
   font-weight: 400;
-  color: #5c3a48;
-  background: #fff8fb;
+  color: #2f4356;
+  background: #e8f0f6;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
