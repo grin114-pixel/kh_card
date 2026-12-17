@@ -490,6 +490,7 @@ export default function App() {
                   <input
                     className="excel-input"
                     type="text"
+                    size={1}
                     value={row.content}
                     data-row-id={row.id}
                     data-col="content"
@@ -501,6 +502,7 @@ export default function App() {
                   <input
                     className="excel-input excel-input--amount"
                     type="text"
+                    size={1}
                     inputMode="numeric"
                     value={
                       editingAmountRowId === row.id && amountDraft !== null
@@ -645,6 +647,11 @@ export default function App() {
       )}
 
       {toastMsg ? <div className="toast-message">{toastMsg}</div> : null}
+
+      <header className="main-header">
+        <img className="main-header-icon" src="/card-icon.svg" alt="" aria-hidden="true" />
+        <h1 className="main-title">경호 카드</h1>
+      </header>
 
       {dataError ? (
         <section className="notice-card notice-card--error">

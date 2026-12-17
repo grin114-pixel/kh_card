@@ -13,7 +13,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.png', 'favicon-48.png', 'apple-touch-icon.png', 'pwa-192.png', 'pwa-512.png', 'kh-card-icon.jpg', 'card-icon.svg'],
+      includeAssets: ['favicon.svg', 'favicon.png', 'favicon-48.png', 'apple-touch-icon.png', 'pwa-192.png', 'pwa-512.png', 'kh-card-icon.png', 'card-icon.svg', 'icon.svg'],
       manifest: {
         name: '💳 경호 카드',
         short_name: '💳 경호 카드',

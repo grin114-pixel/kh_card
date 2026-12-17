@@ -1,7 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#e9f1f7"/>
-  <rect x="146" y="176" width="220" height="160" rx="28" fill="#678aac"/>
-  <rect x="146" y="212" width="220" height="34" fill="#4f718f"/>
-  <rect x="176" y="272" width="52" height="38" rx="8" fill="#e8c37a"/>
-  <rect x="176" y="322" width="92" height="12" rx="6" fill="#ffffff" opacity="0.75"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="경호 카드">
+  <rect width="512" height="512" fill="#e9f1f7"/>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7b9cbc"/>
+      <stop offset="0.72" stop-color="#678aac"/>
+      <stop offset="1" stop-color="#5d7f9f"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="86" y="156" width="340" height="200" rx="36"/>
+    </clipPath>
+  </defs>
+  <rect x="86" y="168" width="340" height="200" rx="36" fill="#496b88" opacity="0.28"/>
+  <rect x="86" y="156" width="340" height="200" rx="36" fill="url(#card)"/>
+  <g clip-path="url(#card-clip)">
+    <rect x="86" y="156" width="340" height="42" fill="#ffffff" opacity="0.10"/>
+    <rect x="86" y="322" width="340" height="34" fill="#4f718f" opacity="0.55"/>
+  </g>
+  <g>
+    <rect x="126" y="218" width="74" height="56" rx="13" fill="#e8c37a" stroke="#c99b4a" stroke-width="4"/>
+    <path d="M126 246h24m26 0h24M150 218v18m0 20v18m26-56v18m0 20v18" fill="none" stroke="#c99b4a" stroke-width="4"/>
+    <ellipse cx="163" cy="246" rx="13" ry="17" fill="#f0d08c" stroke="#c99b4a" stroke-width="4"/>
+  </g>
 </svg>

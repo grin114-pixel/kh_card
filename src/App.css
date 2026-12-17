@@ -23,7 +23,7 @@ body {
   max-width: 560px;
   margin: 0 auto;
   min-height: 100vh;
-  padding: 16px 14px 96px;
+  padding: 12px 14px 96px;
 }
 
 .app-shell--detail {
@@ -54,6 +54,34 @@ body {
   font-weight: 700;
   color: var(--blue-dark);
   margin-bottom: 18px;
+}
+
+/* ─── main header ───────────────────────────────────────────────────────── */
+
+.main-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0 2px 14px;
+}
+
+.main-header-icon {
+  width: 54px;
+  height: 40px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 11px;
+  box-shadow: 0 4px 14px rgba(79, 113, 143, 0.14);
+}
+
+.main-title {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--blue-dark);
+  letter-spacing: -0.01em;
 }
 
 /* ─── main list ─────────────────────────────────────────────────────────── */
@@ -182,15 +210,15 @@ body {
 /* ─── detail ────────────────────────────────────────────────────────────── */
 
 .detail-header {
-  display: flex;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
   align-items: center;
-  gap: 12px;
   min-height: 44px;
   margin-bottom: 10px;
 }
 
 .back-button {
-  flex: none;
+  justify-self: start;
   width: 44px;
   height: 44px;
   border: none;
@@ -212,6 +240,7 @@ body {
 
 .detail-title {
   margin: 0;
+  text-align: center;
   font-size: 21px;
   font-weight: 800;
   color: var(--blue-dark);
@@ -226,40 +255,41 @@ body {
 }
 
 .excel-wrap {
+  display: grid;
+  /* 체크·금액 열은 내용에 맞는 최소 너비만, 나머지는 전부 내용 열이 차지한다. */
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
   border: 1px solid var(--line);
   border-radius: 16px;
   overflow: hidden;
 }
 
 .excel-row {
-  display: grid;
-  grid-template-columns: 52px 1fr 132px;
-  height: 38px;
-  border-top: 1px solid var(--line);
-  background: #fff;
-}
-
-.excel-row:first-child {
-  border-top: none;
-}
-
-.excel-header {
-  background: var(--blue-pale);
+  display: contents;
 }
 
 .excel-cell {
   display: flex;
   align-items: center;
+  height: 38px;
   min-width: 0;
+  border-top: 1px solid var(--line);
   border-left: 1px solid var(--line);
+  background: #fff;
 }
 
-.excel-cell:first-child {
-  border-left: none;
+.excel-header .excel-cell {
+  border-top: none;
+  background: var(--blue-pale);
 }
 
 .cell-check {
   justify-content: center;
+  padding: 0 10px;
+  border-left: none;
+}
+
+.cell-amount {
+  white-space: nowrap;
 }
 
 .header-cell-text {
@@ -268,6 +298,7 @@ body {
   font-size: 15px;
   font-weight: 700;
   color: var(--blue-dark);
+  white-space: nowrap;
 }
 
 .row-check-input {
@@ -296,13 +327,14 @@ body {
 
 .excel-input--amount {
   text-align: right;
+  white-space: nowrap;
 }
 
 .excel-input::placeholder {
   color: #b9c9d8;
 }
 
-.excel-row--total {
+.excel-row--total .excel-cell {
   background: var(--blue-soft);
 }
 
@@ -311,6 +343,7 @@ body {
   font-weight: 700;
   color: var(--blue-dark);
   padding-left: 12px;
+  white-space: nowrap;
 }
 
 .total-amount {
@@ -319,7 +352,8 @@ body {
   font-size: 15px;
   font-weight: 800;
   color: var(--blue-dark);
-  padding-right: 12px;
+  padding: 0 12px;
+  white-space: nowrap;
 }
 
 .table-footer {
@@ -553,7 +587,7 @@ body {
 }
 
 @media (max-width: 420px) {
-  .excel-row {
-    grid-template-columns: 46px 1fr 118px;
+  .cell-check {
+    padding: 0 8px;
   }
 }
