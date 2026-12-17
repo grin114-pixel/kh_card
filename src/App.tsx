@@ -416,7 +416,7 @@ export default function App() {
       <div className="auth-shell">
         <div className="pin-card">
           <div className="app-badge">
-            <span>💳 경호 카드</span>
+            <span>경호 카드</span>
           </div>
           <section className="notice-card">
             <h2>Supabase 연결이 필요해요</h2>
